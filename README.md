@@ -2,6 +2,8 @@
 
 A small Next.js (13) project that generates a developer portfolio. It uses React, Tailwind CSS, and a few remark plugins for markdown processing.
 
+**Live Demo:** https://portfoliogenerator-murex.vercel.app/
+
 ## Features
 - Next.js 13 app
 - TypeScript support
@@ -94,4 +96,3 @@ Notes:
 - The workflow uses the built-in `GITHUB_TOKEN`, so no extra secrets are required for basic publishing.
 - The `export` script (`npm run export`) runs `next build && next export` and produces a static `out/` directory.
 - This approach works well for static Next.js sites that rely on `next export` friendly features.
-#
